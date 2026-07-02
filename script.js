@@ -386,24 +386,24 @@ const youtubeResources = [
     month: "Month 1 — SQL Mastery",
     sections: [
       { topic: "SQL Fundamentals (Full Courses)", videos: [
-        { title: "SQL Full Course for Beginners — Kudvenkat", url: "https://www.youtube.com/watch?v=7GVFYt6_ZFM", duration: "4h" },
-        { title: "SQL Tutorial for Beginners — Programming with Mosh", url: "https://www.youtube.com/watch?v=7S_tz1z_5bA", duration: "3h" },
-        { title: "Advanced SQL Course — freeCodeCamp", url: "https://www.youtube.com/watch?v=M-55BmjOuXY", duration: "4h" },
+        { title: "SQL Tutorial - Full Database Course for Beginners — freeCodeCamp", url: "https://www.youtube.com/results?search_query=freeCodeCamp+SQL+full+database+course+beginners", duration: "4h" },
+        { title: "SQL Tutorial for Beginners — Programming with Mosh", url: "https://www.youtube.com/results?search_query=programming+with+mosh+SQL+tutorial+beginners", duration: "3h" },
+        { title: "SQL for Data Analytics — Alex The Analyst", url: "https://www.youtube.com/results?search_query=alex+the+analyst+SQL+for+data+analytics+full+course", duration: "4h" },
       ]},
       { topic: "Window Functions", videos: [
-        { title: "SQL Window Functions — Complete Tutorial", url: "https://www.youtube.com/watch?v=Ww71knvhQ-s", duration: "1h" },
-        { title: "Window Functions in SQL — TechTFQ", url: "https://www.youtube.com/watch?v=zAmJPdZu8Rg", duration: "45m" },
-        { title: "ROW_NUMBER, RANK, DENSE_RANK Explained", url: "https://www.youtube.com/watch?v=QFj-hZi8MKk", duration: "25m" },
+        { title: "SQL Window Functions — TechTFQ (Playlist)", url: "https://www.youtube.com/results?search_query=techTFQ+SQL+window+functions+tutorial", duration: "1.5h" },
+        { title: "Window Functions in SQL — LearnSQL", url: "https://www.youtube.com/results?search_query=SQL+window+functions+ROW_NUMBER+RANK+tutorial", duration: "45m" },
+        { title: "Advanced SQL: Window Functions — DataCamp", url: "https://www.youtube.com/results?search_query=advanced+SQL+window+functions+partition+by+tutorial", duration: "30m" },
       ]},
       { topic: "SQL Interview Prep", videos: [
-        { title: "Top 10 SQL Interview Questions — TechTFQ", url: "https://www.youtube.com/watch?v=h-I3E0AkMcQ", duration: "30m" },
-        { title: "Solve 5 SQL Puzzles — DataWithDanny", url: "https://www.youtube.com/watch?v=NDJB9YMGoAI", duration: "45m" },
-        { title: "SQL Query Optimization — Hussein Nasser", url: "https://www.youtube.com/watch?v=BHwzDmr6d7s", duration: "35m" },
+        { title: "Top SQL Interview Questions — TechTFQ", url: "https://www.youtube.com/results?search_query=techTFQ+top+SQL+interview+questions", duration: "30m" },
+        { title: "Solve SQL Puzzles — DataLemur YouTube", url: "https://www.youtube.com/results?search_query=datalemur+SQL+interview+questions+walkthrough", duration: "45m" },
+        { title: "SQL Query Optimization Tips — Hussein Nasser", url: "https://www.youtube.com/results?search_query=hussein+nasser+SQL+query+optimization", duration: "35m" },
       ]},
-      { topic: "CTEs & Query Optimization", videos: [
-        { title: "CTEs Explained — Bro Code", url: "https://www.youtube.com/watch?v=K1WeoKxLZ5o", duration: "15m" },
-        { title: "Recursive CTEs — Kudvenkat", url: "https://www.youtube.com/watch?v=7hZYh9qXxe4", duration: "20m" },
-        { title: "Execution Plans & Indexing — Brent Ozar", url: "https://www.youtube.com/watch?v=pWS7XRbi2X4", duration: "1h" },
+      { topic: "CTEs & Indexes", videos: [
+        { title: "CTEs in SQL Explained — Alex The Analyst", url: "https://www.youtube.com/results?search_query=alex+the+analyst+CTEs+SQL+tutorial", duration: "15m" },
+        { title: "SQL Indexes Explained — Web Dev Simplified", url: "https://www.youtube.com/results?search_query=web+dev+simplified+SQL+indexes+explained", duration: "15m" },
+        { title: "SQL Execution Plans & Performance — Brent Ozar", url: "https://www.youtube.com/results?search_query=brent+ozar+SQL+execution+plans+beginners", duration: "1h" },
       ]}
     ]
   },
@@ -411,20 +411,20 @@ const youtubeResources = [
     month: "Month 2 — Python & PySpark",
     sections: [
       { topic: "Python for Data Engineering", videos: [
-        { title: "Python Full Course — freeCodeCamp", url: "https://www.youtube.com/watch?v=rfscVS0vtbw", duration: "4.5h" },
-        { title: "Python OOP Tutorial — Corey Schafer (Playlist)", url: "https://www.youtube.com/watch?v=ZDa-Z5JzLYM&list=PL-osiE80TeTsqhIuOqKhwlXsIBIdSeYtc", duration: "2h" },
-        { title: "Python Decorators & Generators — Tech With Tim", url: "https://www.youtube.com/watch?v=FsAPt_9Bf3U", duration: "30m" },
+        { title: "Python Full Course for Beginners — freeCodeCamp", url: "https://www.youtube.com/results?search_query=freeCodeCamp+python+full+course+beginners+2024", duration: "4.5h" },
+        { title: "Python OOP Tutorial — Corey Schafer (Playlist)", url: "https://www.youtube.com/results?search_query=corey+schafer+python+OOP+tutorial+playlist", duration: "2h" },
+        { title: "Python Decorators & Generators — Corey Schafer", url: "https://www.youtube.com/results?search_query=corey+schafer+python+decorators+generators", duration: "30m" },
       ]},
       { topic: "PySpark", videos: [
-        { title: "PySpark Full Course — Krish Naik", url: "https://www.youtube.com/watch?v=_C8kWso4ne4", duration: "6h" },
-        { title: "Apache Spark in 100 Seconds + Tutorial — Fireship", url: "https://www.youtube.com/watch?v=0XCYClIzPiw", duration: "12m" },
-        { title: "PySpark Tutorial for Beginners — freeCodeCamp", url: "https://www.youtube.com/watch?v=_C8kWso4ne4", duration: "3h" },
-        { title: "Spark Performance Tuning — Rock the JVM", url: "https://www.youtube.com/watch?v=daXLGsmcAkM", duration: "1h" },
+        { title: "PySpark Full Course — Krish Naik", url: "https://www.youtube.com/results?search_query=krish+naik+pyspark+full+course+tutorial", duration: "6h" },
+        { title: "Apache Spark Core Concepts — Databricks", url: "https://www.youtube.com/results?search_query=apache+spark+core+concepts+databricks+tutorial", duration: "30m" },
+        { title: "PySpark for Beginners — Darshil Parmar", url: "https://www.youtube.com/results?search_query=darshil+parmar+pyspark+beginners+tutorial", duration: "2h" },
+        { title: "Spark Performance Tuning — Rock the JVM", url: "https://www.youtube.com/results?search_query=rock+the+JVM+spark+performance+tuning", duration: "1h" },
       ]},
       { topic: "Data Modeling Basics", videos: [
-        { title: "Star Schema vs Snowflake Schema — Seattle Data Guy", url: "https://www.youtube.com/watch?v=hQvCBz4eA0Y", duration: "15m" },
-        { title: "Dimensional Modeling Full Course — Data Warehouse Toolkit", url: "https://www.youtube.com/watch?v=lWPiSZf7-uQ", duration: "1h" },
-        { title: "Fact vs Dimension Tables — Darshil Parmar", url: "https://www.youtube.com/watch?v=8Dgp_GePFko", duration: "20m" },
+        { title: "Dimensional Modeling — Seattle Data Guy", url: "https://www.youtube.com/results?search_query=seattle+data+guy+dimensional+modeling+star+schema", duration: "15m" },
+        { title: "Star Schema vs Snowflake Explained", url: "https://www.youtube.com/results?search_query=star+schema+vs+snowflake+schema+data+warehouse+explained", duration: "20m" },
+        { title: "Fact vs Dimension Tables — Darshil Parmar", url: "https://www.youtube.com/results?search_query=darshil+parmar+fact+table+dimension+table+data+modeling", duration: "20m" },
       ]}
     ]
   },
@@ -432,26 +432,26 @@ const youtubeResources = [
     month: "Month 3 — Cloud, Fabric & dbt",
     sections: [
       { topic: "Azure Data Factory", videos: [
-        { title: "Azure Data Factory Full Course — Adam Marczak", url: "https://www.youtube.com/watch?v=EpDkxTHAhOs", duration: "3h" },
-        { title: "ADF Tutorial for Beginners — WafaStudies", url: "https://www.youtube.com/watch?v=fQ7xQMb8cMo", duration: "4h" },
-        { title: "ADF Pipeline Design Patterns — Mr. K Talks Tech", url: "https://www.youtube.com/watch?v=K3N8SAAKJCY", duration: "45m" },
+        { title: "Azure Data Factory Full Course — Adam Marczak", url: "https://www.youtube.com/results?search_query=adam+marczak+azure+data+factory+full+course", duration: "3h" },
+        { title: "ADF Tutorial for Beginners — WafaStudies", url: "https://www.youtube.com/results?search_query=wafastudies+azure+data+factory+tutorial+beginners", duration: "4h" },
+        { title: "ADF End-to-End Project — Mr. K Talks Tech", url: "https://www.youtube.com/results?search_query=mr+k+talks+tech+azure+data+factory+project", duration: "1h" },
       ]},
       { topic: "Microsoft Fabric", videos: [
-        { title: "Microsoft Fabric Full Course — WafaStudies", url: "https://www.youtube.com/watch?v=5Gv5sPs1Xnk", duration: "5h" },
-        { title: "Fabric Lakehouse Tutorial — Guy in a Cube", url: "https://www.youtube.com/watch?v=pUYeL5C-gMY", duration: "30m" },
-        { title: "Medallion Architecture in Fabric — Mr. K Talks Tech", url: "https://www.youtube.com/watch?v=B1kIVHeJk7E", duration: "25m" },
-        { title: "DP-700 Exam Prep — John Savill", url: "https://www.youtube.com/watch?v=nfBzmA0hNfc", duration: "3h" },
+        { title: "Microsoft Fabric Full Course — WafaStudies", url: "https://www.youtube.com/results?search_query=wafastudies+microsoft+fabric+full+course", duration: "5h" },
+        { title: "Fabric Lakehouse Tutorial — Guy in a Cube", url: "https://www.youtube.com/results?search_query=guy+in+a+cube+microsoft+fabric+lakehouse+tutorial", duration: "30m" },
+        { title: "Medallion Architecture in Fabric — Mr. K Talks Tech", url: "https://www.youtube.com/results?search_query=mr+k+talks+tech+medallion+architecture+fabric", duration: "25m" },
+        { title: "DP-700 Exam Prep — Full Study Guide", url: "https://www.youtube.com/results?search_query=DP-700+exam+prep+microsoft+fabric+analytics+engineer", duration: "3h" },
       ]},
       { topic: "Delta Lake", videos: [
-        { title: "Delta Lake Explained in 10 Minutes", url: "https://www.youtube.com/watch?v=LJtShrQqYZY", duration: "10m" },
-        { title: "Delta Lake Full Deep Dive — Databricks", url: "https://www.youtube.com/watch?v=BMO90DI82Dc", duration: "45m" },
-        { title: "Time Travel & VACUUM in Delta — Seattle Data Guy", url: "https://www.youtube.com/watch?v=GqChSvmXIbk", duration: "15m" },
+        { title: "Delta Lake Explained — Advancing Analytics", url: "https://www.youtube.com/results?search_query=advancing+analytics+delta+lake+explained", duration: "15m" },
+        { title: "Delta Lake Tutorial — Databricks", url: "https://www.youtube.com/results?search_query=databricks+delta+lake+tutorial+ACID+time+travel", duration: "45m" },
+        { title: "Delta Lake vs Parquet — Seattle Data Guy", url: "https://www.youtube.com/results?search_query=seattle+data+guy+delta+lake+vs+parquet", duration: "15m" },
       ]},
       { topic: "dbt (data build tool)", videos: [
-        { title: "dbt Core Full Course — freeCodeCamp", url: "https://www.youtube.com/watch?v=uFbS5TNA5Ik", duration: "3.5h" },
+        { title: "dbt Core Full Course — freeCodeCamp", url: "https://www.youtube.com/results?search_query=freeCodeCamp+dbt+core+full+course", duration: "3.5h" },
         { title: "dbt Fundamentals (Official Free Course)", url: "https://courses.getdbt.com/courses/fundamentals", duration: "5h" },
-        { title: "dbt in 5 Minutes — Kahan Data Solutions", url: "https://www.youtube.com/watch?v=5rNquRnNb4E", duration: "5m" },
-        { title: "dbt Best Practices — Claire from dbt Labs", url: "https://www.youtube.com/watch?v=UMMjFtDKRo4", duration: "40m" },
+        { title: "dbt Tutorial for Beginners — Kahan Data Solutions", url: "https://www.youtube.com/results?search_query=kahan+data+solutions+dbt+tutorial+beginners", duration: "30m" },
+        { title: "dbt Best Practices — dbt Labs", url: "https://www.youtube.com/results?search_query=dbt+labs+best+practices+data+modeling", duration: "40m" },
       ]}
     ]
   },
@@ -459,28 +459,28 @@ const youtubeResources = [
     month: "Month 4 — System Design, Streaming & Airflow",
     sections: [
       { topic: "Apache Airflow", videos: [
-        { title: "Airflow Full Course — Astronomer (Official)", url: "https://www.youtube.com/watch?v=K9AnJ9_ZAXE&list=PLwFJcsJ61oujAqYpMp1kdUBcPG0sE0QMT", duration: "4h" },
-        { title: "Airflow Tutorial for Beginners — TupleSpectra", url: "https://www.youtube.com/watch?v=z7xyNOF8tak", duration: "2h" },
-        { title: "Apache Airflow in 1 Hour — Code With Yu", url: "https://www.youtube.com/watch?v=AHMm1wfGuHE", duration: "1h" },
-        { title: "Airflow DAGs, Operators, XComs — Marc Lamberti", url: "https://www.youtube.com/watch?v=s-r2gEr7YW4", duration: "45m" },
-        { title: "Airflow vs Prefect vs Dagster — Seattle Data Guy", url: "https://www.youtube.com/watch?v=MPn-5GdGwSA", duration: "20m" },
+        { title: "Airflow Full Course — Astronomer (Official Playlist)", url: "https://www.youtube.com/results?search_query=astronomer+apache+airflow+tutorial+full+course", duration: "4h" },
+        { title: "Airflow Tutorial for Beginners — Marc Lamberti", url: "https://www.youtube.com/results?search_query=marc+lamberti+apache+airflow+tutorial+beginners", duration: "2h" },
+        { title: "Apache Airflow in Practice — TupleSpectra", url: "https://www.youtube.com/results?search_query=tuplespectra+apache+airflow+tutorial", duration: "1.5h" },
+        { title: "Airflow DAGs, Operators, XComs Explained", url: "https://www.youtube.com/results?search_query=apache+airflow+DAG+operators+XCom+tutorial+explained", duration: "45m" },
+        { title: "Airflow vs Prefect vs Dagster — Seattle Data Guy", url: "https://www.youtube.com/results?search_query=seattle+data+guy+airflow+vs+prefect+vs+dagster", duration: "20m" },
       ]},
       { topic: "Apache Kafka & Streaming", videos: [
-        { title: "Kafka Full Course — Conduktor", url: "https://www.youtube.com/watch?v=CU44hKLMg7k", duration: "3h" },
-        { title: "Kafka in 100 Seconds — Fireship", url: "https://www.youtube.com/watch?v=uvb00oaa3k8", duration: "3m" },
-        { title: "Kafka for Beginners — Stephane Maarek", url: "https://www.youtube.com/watch?v=qu96DFXtbG4", duration: "30m" },
-        { title: "Spark Structured Streaming — Rock the JVM", url: "https://www.youtube.com/watch?v=S1Hfpz_-3zg", duration: "1h" },
+        { title: "Kafka Full Course — Conduktor", url: "https://www.youtube.com/results?search_query=conduktor+apache+kafka+full+course+beginners", duration: "3h" },
+        { title: "Kafka in 100 Seconds — Fireship", url: "https://www.youtube.com/results?search_query=fireship+kafka+100+seconds", duration: "3m" },
+        { title: "Kafka for Beginners — Stephane Maarek", url: "https://www.youtube.com/results?search_query=stephane+maarek+apache+kafka+beginners+course", duration: "30m" },
+        { title: "Spark Structured Streaming Tutorial", url: "https://www.youtube.com/results?search_query=spark+structured+streaming+tutorial+beginners+pyspark", duration: "1h" },
       ]},
       { topic: "System Design for Data Engineering", videos: [
-        { title: "Data Engineering System Design — Seattle Data Guy", url: "https://www.youtube.com/watch?v=bkat2MMclis", duration: "30m" },
-        { title: "Design a Data Pipeline — System Design Interview", url: "https://www.youtube.com/watch?v=buDCLqqdELQ", duration: "25m" },
-        { title: "Lambda vs Kappa Architecture — Darshil Parmar", url: "https://www.youtube.com/watch?v=XHbI-VTM2dE", duration: "15m" },
-        { title: "CDC (Change Data Capture) Explained — Debezium", url: "https://www.youtube.com/watch?v=GqK6E7kRFlg", duration: "20m" },
+        { title: "Data Pipeline System Design — Seattle Data Guy", url: "https://www.youtube.com/results?search_query=seattle+data+guy+data+pipeline+system+design", duration: "30m" },
+        { title: "Design a Data Pipeline — Interview", url: "https://www.youtube.com/results?search_query=system+design+interview+data+pipeline+architecture", duration: "25m" },
+        { title: "Lambda vs Kappa Architecture — Explained", url: "https://www.youtube.com/results?search_query=lambda+vs+kappa+architecture+data+engineering+explained", duration: "15m" },
+        { title: "Change Data Capture (CDC) Explained", url: "https://www.youtube.com/results?search_query=change+data+capture+CDC+explained+debezium+tutorial", duration: "20m" },
       ]},
       { topic: "Data Modeling (Advanced)", videos: [
-        { title: "SCD Type 1 & 2 Explained — Darshil Parmar", url: "https://www.youtube.com/watch?v=Yh4oWMNXi4I", duration: "25m" },
-        { title: "Data Modeling for Analytics — Kimball Method", url: "https://www.youtube.com/watch?v=lWPiSZf7-uQ", duration: "45m" },
-        { title: "Great Expectations Tutorial — Data Engineering", url: "https://www.youtube.com/watch?v=_0hxl03JoA0", duration: "30m" },
+        { title: "SCD Type 1, 2, 3 Explained — Darshil Parmar", url: "https://www.youtube.com/results?search_query=darshil+parmar+slowly+changing+dimensions+SCD+type+1+2", duration: "25m" },
+        { title: "Advanced Dimensional Modeling — Kimball", url: "https://www.youtube.com/results?search_query=kimball+dimensional+modeling+advanced+data+warehouse", duration: "45m" },
+        { title: "Great Expectations Data Quality Tutorial", url: "https://www.youtube.com/results?search_query=great+expectations+data+quality+python+tutorial", duration: "30m" },
       ]}
     ]
   },
@@ -488,21 +488,21 @@ const youtubeResources = [
     month: "Month 5 — Projects & Portfolio",
     sections: [
       { topic: "End-to-End DE Projects (Inspiration)", videos: [
-        { title: "DE Project: Spotify ETL — Darshil Parmar", url: "https://www.youtube.com/watch?v=qq2J5d3O8Qw", duration: "45m" },
-        { title: "DE Project: Real-time Streaming — CodeWithYu", url: "https://www.youtube.com/watch?v=GqAcTrqKcrY", duration: "1.5h" },
-        { title: "DE Project: Stock Market Kafka — Darshil Parmar", url: "https://www.youtube.com/watch?v=KerNf0NANMo", duration: "1h" },
-        { title: "Build ETL Pipeline with Airflow — freeCodeCamp", url: "https://www.youtube.com/watch?v=s-r2gEr7YW4", duration: "2h" },
-        { title: "5 Projects for Your DE Portfolio — Seattle Data Guy", url: "https://www.youtube.com/watch?v=V-ywLXfIIaE", duration: "20m" },
+        { title: "End-to-End DE Project: Spotify ETL — Darshil Parmar", url: "https://www.youtube.com/results?search_query=darshil+parmar+end+to+end+data+engineering+project+spotify", duration: "45m" },
+        { title: "Real-time Streaming Project — CodeWithYu", url: "https://www.youtube.com/results?search_query=code+with+yu+data+engineering+streaming+project", duration: "1.5h" },
+        { title: "Stock Market Kafka Project — Darshil Parmar", url: "https://www.youtube.com/results?search_query=darshil+parmar+stock+market+kafka+data+engineering+project", duration: "1h" },
+        { title: "ETL Pipeline with Airflow Project", url: "https://www.youtube.com/results?search_query=data+engineering+project+ETL+pipeline+airflow+tutorial", duration: "2h" },
+        { title: "5 DE Projects for Your Portfolio — Seattle Data Guy", url: "https://www.youtube.com/results?search_query=seattle+data+guy+data+engineering+projects+portfolio", duration: "20m" },
       ]},
       { topic: "GitHub & Portfolio Tips", videos: [
-        { title: "How to Make a GitHub Profile README", url: "https://www.youtube.com/watch?v=G-EGDH50hGE", duration: "15m" },
-        { title: "Build a Data Engineering Portfolio — Andreas Kretz", url: "https://www.youtube.com/watch?v=H_1cOGZOjCQ", duration: "30m" },
-        { title: "Technical Blog Writing Tips — Forrest Knight", url: "https://www.youtube.com/watch?v=YODPgBadj80", duration: "12m" },
+        { title: "How to Make a GitHub Profile README", url: "https://www.youtube.com/results?search_query=how+to+make+github+profile+README+tutorial", duration: "15m" },
+        { title: "Build a Data Engineering Portfolio — Andreas Kretz", url: "https://www.youtube.com/results?search_query=andreas+kretz+data+engineering+portfolio+tips", duration: "30m" },
+        { title: "How to Write Technical Blog Posts", url: "https://www.youtube.com/results?search_query=how+to+write+technical+blog+posts+developer", duration: "12m" },
       ]},
-      { topic: "CI/CD & Testing", videos: [
-        { title: "GitHub Actions for Data Pipelines — Ssali Jonathan", url: "https://www.youtube.com/watch?v=R8_veQiYBjI", duration: "30m" },
-        { title: "Testing PySpark — Data Engineering YouTube", url: "https://www.youtube.com/watch?v=it7x-5GYEPY", duration: "20m" },
-        { title: "Docker for Data Engineers — TechWorld with Nana", url: "https://www.youtube.com/watch?v=3c-iBn73dDE", duration: "2h" },
+      { topic: "CI/CD & Docker", videos: [
+        { title: "GitHub Actions Tutorial — TechWorld with Nana", url: "https://www.youtube.com/results?search_query=techworld+with+nana+github+actions+tutorial", duration: "30m" },
+        { title: "Docker Full Course — TechWorld with Nana", url: "https://www.youtube.com/results?search_query=techworld+with+nana+docker+tutorial+full+course", duration: "2h" },
+        { title: "Docker for Data Engineers — Seattle Data Guy", url: "https://www.youtube.com/results?search_query=seattle+data+guy+docker+data+engineering", duration: "20m" },
       ]}
     ]
   },
@@ -510,20 +510,20 @@ const youtubeResources = [
     month: "Month 6 — Interview Prep & Applications",
     sections: [
       { topic: "DE Interview Prep", videos: [
-        { title: "Data Engineering Interview Questions — TechTFQ", url: "https://www.youtube.com/watch?v=bnOkN42MvFk", duration: "45m" },
-        { title: "Top 50 DE Interview Questions — Darshil Parmar", url: "https://www.youtube.com/watch?v=gVT0dAvjhtM", duration: "1h" },
-        { title: "SQL Interview Questions — TechTFQ (Top 10)", url: "https://www.youtube.com/watch?v=h-I3E0AkMcQ", duration: "30m" },
-        { title: "PySpark Interview Questions — Krish Naik", url: "https://www.youtube.com/watch?v=pREaGMDKRmY", duration: "40m" },
+        { title: "Data Engineering Interview Questions — TechTFQ", url: "https://www.youtube.com/results?search_query=techTFQ+data+engineering+interview+questions", duration: "45m" },
+        { title: "Top DE Interview Questions — Darshil Parmar", url: "https://www.youtube.com/results?search_query=darshil+parmar+data+engineering+interview+questions", duration: "1h" },
+        { title: "SQL Interview Questions for DE — TechTFQ", url: "https://www.youtube.com/results?search_query=techTFQ+SQL+interview+questions+data+engineer", duration: "30m" },
+        { title: "PySpark Interview Questions Explained", url: "https://www.youtube.com/results?search_query=pyspark+interview+questions+answers+data+engineer", duration: "40m" },
       ]},
       { topic: "Behavioral & Communication", videos: [
-        { title: "STAR Method Interview Answers — Don Georgevich", url: "https://www.youtube.com/watch?v=0nN7Q7DrI6Q", duration: "20m" },
-        { title: "Tell Me About Yourself — Jeff Su", url: "https://www.youtube.com/watch?v=es7XtrlsDIQ", duration: "10m" },
-        { title: "Salary Negotiation Tips — Josh Fluke", url: "https://www.youtube.com/watch?v=u9BoG1n1948", duration: "15m" },
+        { title: "STAR Method Interview Answers — Examples", url: "https://www.youtube.com/results?search_query=STAR+method+interview+answers+examples+behavioral", duration: "20m" },
+        { title: "Tell Me About Yourself — Best Answer — Jeff Su", url: "https://www.youtube.com/results?search_query=jeff+su+tell+me+about+yourself+best+answer", duration: "10m" },
+        { title: "Salary Negotiation Tips for Engineers", url: "https://www.youtube.com/results?search_query=salary+negotiation+tips+software+engineer", duration: "15m" },
       ]},
       { topic: "Mock Interviews & System Design", videos: [
-        { title: "Mock DE Interview (Full) — ExcelR", url: "https://www.youtube.com/watch?v=yz39fEqOjFk", duration: "45m" },
-        { title: "System Design for DE Interview — Gaurav Sen", url: "https://www.youtube.com/watch?v=xQnIN9bW0og", duration: "30m" },
-        { title: "How I Got into a Product Company — Sundas Khalid", url: "https://www.youtube.com/watch?v=5Vq7MZaC9EI", duration: "15m" },
+        { title: "Mock Data Engineering Interview", url: "https://www.youtube.com/results?search_query=mock+data+engineering+interview+SQL+python+system+design", duration: "45m" },
+        { title: "System Design Interview for DE", url: "https://www.youtube.com/results?search_query=system+design+interview+data+engineering+pipeline", duration: "30m" },
+        { title: "How to Get into Product Companies — Tips", url: "https://www.youtube.com/results?search_query=how+to+get+into+product+based+company+data+engineer+tips", duration: "15m" },
       ]}
     ]
   }
