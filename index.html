@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6-Month Data Engineering Roadmap</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%233b82f6'/><text y='75' x='15' font-size='60' fill='white'>DE</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>6-Month Data Engineering Roadmap</h1>
+  <p class="subtitle">Target: 10+ LPA at product/consulting companies &middot; 2-3 hrs/day &middot; All progress saved locally</p>
+</header>
+
+<nav id="tabs">
+  <button class="tab active" data-tab="dashboard">Dashboard</button>
+  <button class="tab" data-tab="today">Today</button>
+  <button class="tab" data-tab="roadmap">Roadmap</button>
+  <button class="tab" data-tab="sql">SQL Practice</button>
+  <button class="tab" data-tab="resources">Resources</button>
+</nav>
+
+<!-- DASHBOARD TAB -->
+<section id="tab-dashboard" class="tab-content active">
+  <div class="stats-grid">
+    <div class="stat-card"><div class="stat-value" id="streak-current">0</div><div class="stat-label">Day Streak</div></div>
+    <div class="stat-card"><div class="stat-value" id="streak-longest">0</div><div class="stat-label">Longest Streak</div></div>
+    <div class="stat-card"><div class="stat-value" id="total-hours">0</div><div class="stat-label">Total Hours</div></div>
+    <div class="stat-card"><div class="stat-value" id="pct-complete">0%</div><div class="stat-label">Complete</div></div>
+    <div class="stat-card countdown"><div class="stat-value" id="countdown-value">0</div><div class="stat-label">Days to Applications</div></div>
+  </div>
+  <div class="card tip-card">
+    <span class="tip-label">Tip of the day:</span> <span id="daily-tip"></span>
+  </div>
+  <div class="dashboard-row">
+    <div class="card">
+      <h3>Progress by Month</h3>
+      <div id="month-progress"></div>
+    </div>
+    <div class="card">
+      <h3>Last 30 Days</h3>
+      <div id="heatmap"></div>
+      <div class="heatmap-legend"><span class="heatmap-cell active"></span> 2h+ <span class="heatmap-cell partial"></span> &lt;2h <span class="heatmap-cell rest"></span> Rest <span class="heatmap-cell"></span> No log</div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Revision Queue</h3>
+    <div id="revision-queue"></div>
+  </div>
+  <div class="card">
+    <h3>Weekly Status</h3>
+    <div id="weekly-status"></div>
+  </div>
+  <div class="card">
+    <h3>Weekly Review</h3>
+    <div class="review-form">
+      <select id="review-week"></select>
+      <textarea id="review-good" rows="2" placeholder="What went well this week?"></textarea>
+      <textarea id="review-bad" rows="2" placeholder="What didn't go well? What was hard?"></textarea>
+      <textarea id="review-next" rows="2" placeholder="Adjustments for next week?"></textarea>
+      <button id="btn-save-review" class="btn-primary">Save Review</button>
+      <span id="review-save-msg" style="color:green;display:none;margin-left:8px">Saved!</span>
+    </div>
+  </div>
+  <div class="card">
+    <button id="btn-export" class="btn-secondary">Export Backup (JSON)</button>
+    <input type="file" id="btn-import" accept=".json" style="margin-left:10px">
+    <span id="import-msg" style="margin-left:8px;color:green;display:none">Imported!</span>
+  </div>
+</section>
+
+<!-- TODAY TAB -->
+<section id="tab-today" class="tab-content">
+  <div class="card">
+    <h3>Daily Log</h3>
+    <div class="log-form">
+      <div class="log-row">
+        <label>Date:</label>
+        <input type="date" id="log-date">
+      </div>
+      <div class="log-row">
+        <label>Hours studied:</label>
+        <input type="number" id="log-hours" min="0" max="12" step="0.5" placeholder="2.5">
+      </div>
+      <div class="log-row">
+        <label>Overall confidence today (1-5):</label>
+        <select id="log-confidence">
+          <option value="1">1 — Struggled a lot</option>
+          <option value="2">2 — Somewhat shaky</option>
+          <option value="3" selected>3 — Understood most of it</option>
+          <option value="4">4 — Comfortable</option>
+          <option value="5">5 — Nailed it</option>
+        </select>
+      </div>
+      <div class="log-row">
+        <label>What I learned today:</label>
+        <textarea id="log-notes" rows="4" placeholder="Key concepts, problems solved, resources used..."></textarea>
+      </div>
+      <button id="btn-save-log" class="btn-primary">Save Today's Log</button>
+      <span id="save-msg" style="color:green;display:none;margin-left:8px">Saved!</span>
+    </div>
+  </div>
+  <div class="card">
+    <div class="day-nav">
+      <button id="btn-prev-day" class="btn-small">&larr; Previous</button>
+      <button id="btn-jump-today" class="btn-small btn-today">Today</button>
+      <h3 id="today-title">Today's Tasks</h3>
+      <button id="btn-next-day" class="btn-small">Next &rarr;</button>
+    </div>
+    <div id="today-tasks"></div>
+    <div style="margin-top:12px">
+      <button id="btn-rest-day" class="btn-secondary">Mark Today as Rest Day (1/week)</button>
+    </div>
+  </div>
+  <div class="card" id="past-log-card" style="display:none">
+    <h3>Log for this day</h3>
+    <div id="past-log-display"></div>
+  </div>
+</section>
+
+<!-- ROADMAP TAB -->
+<section id="tab-roadmap" class="tab-content">
+  <div class="card">
+    <label>Start Date: <input type="date" id="start-date"></label>
+    <button id="btn-set-start" class="btn-small" style="margin-left:10px">Set</button>
+    <span id="day-counter" style="margin-left:15px;font-weight:bold"></span>
+  </div>
+  <div id="roadmap-content"></div>
+</section>
+
+<!-- SQL PRACTICE TAB -->
+<section id="tab-sql" class="tab-content">
+  <div class="card">
+    <h3>SQL Practice Questions (100)</h3>
+    <p>Curated from LeetCode, DataLemur, StrataScratch. 10 topics × 10 questions. Check off as you solve them.</p>
+    <div id="sql-progress"></div>
+  </div>
+  <div id="sql-content"></div>
+</section>
+
+<!-- RESOURCES TAB -->
+<section id="tab-resources" class="tab-content">
+  <div class="card">
+    <h3>YouTube Learning Resources</h3>
+    <p>Curated video courses and tutorials organized by month. Watch these alongside your daily tasks. Check off videos as you complete them.</p>
+    <div id="video-progress"></div>
+  </div>
+  <div id="resources-content"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
